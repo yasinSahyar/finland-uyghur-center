@@ -3785,6 +3785,23 @@ p.form-message.error {
 }
 
 
+/* Logo Boyutunu Küçültme */
+.logo img {
+    max-width: 110px;     /* İstediğin boyuta göre değiştir (140px - 220px arası öneririm) */
+    height: auto;
+    width: auto;
+}
+
+/* Header içindeki logo için ekstra ayar (daha temiz görünüm) */
+.header-logo-support {
+    padding-top: 10px !important;
+    padding-bottom: 15px !important;
+}
+
+.header-logo-support .logo img {
+    max-width: 110px;     /* Buradan da ince ayar yapabilirsin */
+}
+
 
 
 
